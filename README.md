@@ -8,7 +8,7 @@
 
 ## 快速上手（3 步）
 
-1. 在右侧 **[Releases](https://github.com/zhmzhm1028-ai/vocabgo-helper/releases)** 下载最新 **`词达人.zip`** 并完整解压到任意不含中文特殊符号冲突的文件夹（或直接 `git clone` 本仓库）。
+1. 在右侧 **[Releases](https://github.com/meursault128/vocabgo-helper/releases)** 下载最新 **`词达人.zip`** 并完整解压到任意不含中文特殊符号冲突的文件夹（或直接 `git clone` 本仓库）。
 2. 在电脑版微信中通过原链接打开词达人（不要通过微信顶部搜索入口打开，部分客户端会白屏；运行期间不要最小化窗口，系统扬声器/耳机不要静音）。
 3. 双击 **`运行.bat`**：
    - 首次运行会自动检测并按需安装 Python 3.10+、创建 `env\.venv` 独立环境、安装核心依赖与本地离线语音模型。
