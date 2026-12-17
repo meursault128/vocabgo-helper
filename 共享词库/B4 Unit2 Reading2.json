@@ -1,0 +1,496 @@
+{
+  "collective": {
+    "collocations": [
+      "action",
+      "responsibility",
+      "wisdom"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "集体农庄；集体企业"
+      },
+      {
+        "pos": "adj",
+        "zh": "集体的；共同的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "collective economy",
+        "zh": "集体经济"
+      }
+    ]
+  },
+  "consultation": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "商讨会；咨询；磋商"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "in consultation with ...",
+        "zh": "与……磋商"
+      },
+      {
+        "en": "in consultation with",
+        "zh": "与……磋商"
+      }
+    ]
+  },
+  "cooperative": {
+    "collocations": [
+      "agricultural",
+      "consumer",
+      "enterprise",
+      "relationship"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "合作社；合作机构"
+      },
+      {
+        "pos": "adj",
+        "zh": "合作的；有协作精神的"
+      }
+    ],
+    "phrases": []
+  },
+  "cultivation": {
+    "collocations": [
+      "rice",
+      "soil",
+      "virtue"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "耕种；种植；栽培"
+      },
+      {
+        "pos": "n",
+        "zh": "陶冶，培养，修养"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "soil cultivation",
+        "zh": "土壤耕作"
+      },
+      {
+        "en": "rice cultivation",
+        "zh": "水稻种植"
+      }
+    ]
+  },
+  "eliminate": {
+    "collocations": [
+      "noise",
+      "possibility"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "消除；剔除；根除"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "eliminate poverty",
+        "zh": "消除贫困"
+      },
+      {
+        "en": "eliminate noise",
+        "zh": "消除噪声"
+      },
+      {
+        "en": "eliminate the possibility of …",
+        "zh": "排除……的可能性"
+      }
+    ]
+  },
+  "estimate": {
+    "collocations": [
+      "conservative",
+      "cost",
+      "rough"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "估算；估价"
+      },
+      {
+        "pos": "n",
+        "zh": "估计；估价"
+      }
+    ],
+    "phrases": []
+  },
+  "facilitate": {
+    "collocations": [
+      "communication",
+      "cooperation"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "促进；使便利"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "facilitate the development",
+        "zh": "促进发展"
+      },
+      {
+        "en": "facilitate communication",
+        "zh": "促进沟通"
+      },
+      {
+        "en": "facilitate cooperation",
+        "zh": "促进合作"
+      }
+    ]
+  },
+  "fertilizer": {
+    "collocations": [
+      "chemical",
+      "organic"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "肥料；化肥"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "chemical fertilizer",
+        "zh": "化学肥料"
+      },
+      {
+        "en": "compound fertilizer",
+        "zh": "复合肥料"
+      },
+      {
+        "en": "organic fertilizer",
+        "zh": "有机肥"
+      }
+    ]
+  },
+  "fraught": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "充满（不愉快事物）的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be fraught with …",
+        "zh": "充满……"
+      },
+      {
+        "en": "be fraught with",
+        "zh": "充满……"
+      }
+    ]
+  },
+  "handy": {
+    "collocations": [
+      "hints",
+      "tool"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "有用的；方便的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a handy tool",
+        "zh": "好用的工具"
+      },
+      {
+        "en": "handy hints",
+        "zh": "妙招"
+      },
+      {
+        "en": "come in handy",
+        "zh": "有用处；派上用场"
+      }
+    ]
+  },
+  "irrigate": {
+    "collocations": [
+      "crop",
+      "land"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "灌溉"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "irrigate the crop",
+        "zh": "灌溉庄稼"
+      },
+      {
+        "en": "irrigate the land",
+        "zh": "灌溉土地"
+      }
+    ]
+  },
+  "loyal": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "忠诚的；忠心的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a loyal friend",
+        "zh": "忠诚的朋友"
+      },
+      {
+        "en": "be loyal to …",
+        "zh": "对……忠诚"
+      }
+    ]
+  },
+  "mill": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "碾碎，磨成粉"
+      },
+      {
+        "pos": "n",
+        "zh": "磨坊"
+      }
+    ],
+    "phrases": []
+  },
+  "pesticide": {
+    "collocations": [
+      "chemical",
+      "residue"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "杀虫剂"
+      }
+    ],
+    "phrases": []
+  },
+  "profession": {
+    "collocations": [
+      "legal",
+      "medical"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "行业；职业"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the medical profession",
+        "zh": "医疗职业"
+      },
+      {
+        "en": "the teaching profession",
+        "zh": "教师职业"
+      },
+      {
+        "en": "enter a profession",
+        "zh": "进入一个行业"
+      }
+    ]
+  },
+  "route": {
+    "collocations": [
+      "bus",
+      "escape"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "道路；路线"
+      },
+      {
+        "pos": "n",
+        "zh": "途径；方法"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "an escape route",
+        "zh": "逃生路线"
+      },
+      {
+        "en": "a bus route",
+        "zh": "公共汽车路线"
+      }
+    ]
+  },
+  "sow": {
+    "collocations": [
+      "confusion",
+      "discord",
+      "seeds"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "播种"
+      },
+      {
+        "pos": "v",
+        "zh": "散布，传播"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "sow seeds",
+        "zh": "播种"
+      }
+    ]
+  },
+  "stalk": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "梗；柄； 茎"
+      }
+    ],
+    "phrases": []
+  },
+  "standardize": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "使标准化；使合乎标准"
+      }
+    ],
+    "phrases": []
+  },
+  "staple": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "主要的，基本的"
+      },
+      {
+        "pos": "n",
+        "zh": "主要部分；重要内容；（尤指）主食"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the staple crop",
+        "zh": "主要作物"
+      },
+      {
+        "en": "the staple product",
+        "zh": "主要产品"
+      }
+    ]
+  },
+  "sum": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "款项；金额"
+      },
+      {
+        "pos": "n",
+        "zh": "全部；所有"
+      },
+      {
+        "pos": "v",
+        "zh": "总结；概括"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a sum of money",
+        "zh": "一笔钱，款项"
+      },
+      {
+        "en": "sum up",
+        "zh": "总结"
+      }
+    ]
+  },
+  "uneven": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "不平坦的"
+      },
+      {
+        "pos": "adj",
+        "zh": "不均匀的"
+      }
+    ],
+    "phrases": []
+  },
+  "versatile": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "多才多艺的；有多种技能的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a versatile person",
+        "zh": "通才"
+      },
+      {
+        "en": "a versatile actor",
+        "zh": "多才多艺的演员"
+      }
+    ]
+  },
+  "welfare": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "（政府给予的）福利"
+      },
+      {
+        "pos": "n",
+        "zh": "健康；安宁；幸福"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "social welfare",
+        "zh": "社会福利"
+      }
+    ]
+  }
+}

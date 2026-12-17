@@ -1,0 +1,399 @@
+{
+  "abolish": {
+    "collocations": [
+      "law",
+      "slavery"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "废除，废止"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "abolish slavery",
+        "zh": "废除奴隶制"
+      }
+    ]
+  },
+  "channel": {
+    "collocations": [
+      "diplomatic",
+      "tv"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "输送，传送"
+      },
+      {
+        "pos": "n",
+        "zh": "频道；波段"
+      },
+      {
+        "pos": "n",
+        "zh": "渠道；途径"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a sports channel",
+        "zh": "体育频道"
+      }
+    ]
+  },
+  "deficit": {
+    "collocations": [
+      "budget",
+      "trade"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "赤字，亏损"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a trade deficit",
+        "zh": "贸易逆差"
+      },
+      {
+        "en": "a budget deficit",
+        "zh": "预算赤字"
+      }
+    ]
+  },
+  "displace": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "取代；替代"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be displaced by ...",
+        "zh": "被……所取代"
+      },
+      {
+        "en": "be displaced by",
+        "zh": "被……所取代"
+      }
+    ]
+  },
+  "drag": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "障碍，累赘"
+      },
+      {
+        "pos": "v",
+        "zh": "拖，拉，拽"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a drag on ...",
+        "zh": "……的累赘"
+      },
+      {
+        "en": "a drag on",
+        "zh": "……的累赘"
+      }
+    ]
+  },
+  "enlighten": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "启发；启迪；开导"
+      }
+    ],
+    "phrases": []
+  },
+  "fragile": {
+    "collocations": [
+      "china",
+      "economy",
+      "glass"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "易被摧毁的；脆弱的"
+      },
+      {
+        "pos": "adj",
+        "zh": "易碎的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "fragile economy",
+        "zh": "脆弱的经济"
+      },
+      {
+        "en": "a fragile relationship",
+        "zh": "脆弱的关系"
+      }
+    ]
+  },
+  "guarantee": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "保证，担保"
+      },
+      {
+        "pos": "v",
+        "zh": "确保；承诺；答应"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a guarantee of quality",
+        "zh": "质量的保证"
+      },
+      {
+        "en": "give a guarantee",
+        "zh": "提供担保"
+      },
+      {
+        "en": "guarantee sb. sth.",
+        "zh": "保证某人有某物"
+      }
+    ]
+  },
+  "humane": {
+    "collocations": [
+      "society",
+      "treatment"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "仁慈的；同情的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a humane society",
+        "zh": "人道的社会"
+      },
+      {
+        "en": "humane treatment",
+        "zh": "人道待遇"
+      }
+    ]
+  },
+  "imply": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "暗指；暗示"
+      },
+      {
+        "pos": "v",
+        "zh": "意味着，表明"
+      }
+    ],
+    "phrases": []
+  },
+  "loom": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "隐约出现，赫然耸现"
+      },
+      {
+        "pos": "v",
+        "zh": "迫近；临近"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "loom large",
+        "zh": "显得突出；赫然耸现"
+      }
+    ]
+  },
+  "offset": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "抵消；补偿"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "offset the cost",
+        "zh": "抵消成本"
+      }
+    ]
+  },
+  "productivity": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "生产力，生产率"
+      }
+    ],
+    "phrases": []
+  },
+  "proficiency": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "熟练，精通"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "one's proficiency in …",
+        "zh": "对……的熟练"
+      }
+    ]
+  },
+  "render": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "使成为；使得"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "render sb. homeless",
+        "zh": "使某人无家可归"
+      },
+      {
+        "en": "render sth. useless",
+        "zh": "使某事物无用"
+      }
+    ]
+  },
+  "replace": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "替换；取代"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "replace with ...",
+        "zh": "替换为；以……代替"
+      },
+      {
+        "en": "be replaced by ...",
+        "zh": "被……取代"
+      },
+      {
+        "en": "replace with",
+        "zh": "替换为；以……代替"
+      }
+    ]
+  },
+  "shed": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "去除；消除"
+      },
+      {
+        "pos": "v",
+        "zh": "使脱落；使掉落"
+      }
+    ],
+    "phrases": []
+  },
+  "sophisticated": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "精品的，尖端的"
+      },
+      {
+        "pos": "adj",
+        "zh": "精明老练的；老于世故的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a sophisticated system",
+        "zh": "先进的系统"
+      },
+      {
+        "en": "sophisticated technology",
+        "zh": "精密的技术"
+      }
+    ]
+  },
+  "stabilize": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "（使）稳定；巩固"
+      }
+    ],
+    "phrases": []
+  },
+  "technological": {
+    "collocations": [
+      "advances",
+      "changes"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "技术的；科技的；工艺的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "technological advances",
+        "zh": "科技进步"
+      },
+      {
+        "en": "technological changes",
+        "zh": "技术变革"
+      }
+    ]
+  },
+  "vulnerable": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "脆弱的；易受伤害的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be vulnerable to ...",
+        "zh": "容易受……的伤害"
+      },
+      {
+        "en": "be vulnerable to",
+        "zh": "容易受……的伤害"
+      }
+    ]
+  }
+}

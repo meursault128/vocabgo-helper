@@ -1,0 +1,492 @@
+{
+  "anonymous": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "匿名的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "an anonymous letter",
+        "zh": "匿名信"
+      },
+      {
+        "en": "an anonymous donor",
+        "zh": "匿名捐赠者"
+      }
+    ]
+  },
+  "appoint": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "任命；委派"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "appoint sb. to do sth.",
+        "zh": "指派某人做某事"
+      }
+    ]
+  },
+  "botanical": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "植物的"
+      }
+    ],
+    "phrases": []
+  },
+  "clinical": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "临床的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a clinical trial",
+        "zh": "临床试验"
+      }
+    ]
+  },
+  "combination": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "结合"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "in combination with ...",
+        "zh": "与……联合"
+      },
+      {
+        "en": "a combination of ...",
+        "zh": "……的组合"
+      },
+      {
+        "en": "a combination of",
+        "zh": "……的组合"
+      }
+    ]
+  },
+  "contract": {
+    "collocations": [
+      "disease",
+      "sign",
+      "virus"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "合同；契约"
+      },
+      {
+        "pos": "v",
+        "zh": "感染"
+      },
+      {
+        "pos": "v",
+        "zh": "签合同，订立契约"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "contract a disease",
+        "zh": "感染疾病"
+      },
+      {
+        "en": "contract a virus",
+        "zh": "感染病毒"
+      },
+      {
+        "en": "be contracted to do sth.",
+        "zh": "签合同做某事"
+      }
+    ]
+  },
+  "curl": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "卷曲"
+      },
+      {
+        "pos": "n",
+        "zh": "卷发"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "curl up",
+        "zh": "卷起"
+      },
+      {
+        "en": "blonde curls",
+        "zh": "金色卷发"
+      }
+    ]
+  },
+  "customary": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "习惯的；通常的"
+      }
+    ],
+    "phrases": []
+  },
+  "entrust": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "托付；委托"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "entrust … to sb.",
+        "zh": "把……委托给某人"
+      },
+      {
+        "en": "entrust sb. with ...",
+        "zh": "委托某人……"
+      },
+      {
+        "en": "entrust to sb.",
+        "zh": "把……委托给某人"
+      }
+    ]
+  },
+  "forthcoming": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "即将找到的；即将来临的"
+      }
+    ],
+    "phrases": []
+  },
+  "gratitude": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "感激之情"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "express one's gratitude",
+        "zh": "表达感谢"
+      },
+      {
+        "en": "in gratitude for …",
+        "zh": "感谢……"
+      },
+      {
+        "en": "in gratitude to sb.",
+        "zh": "感激某人"
+      }
+    ]
+  },
+  "healthcare": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "医疗保健"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the healthcare system",
+        "zh": "医疗保健体系"
+      }
+    ]
+  },
+  "herb": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "药草；草本植物"
+      }
+    ],
+    "phrases": []
+  },
+  "ingredient": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "成分；（烹调的）原料"
+      },
+      {
+        "pos": "n",
+        "zh": "要素；因素"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a food ingredient",
+        "zh": "食品配料成分"
+      },
+      {
+        "en": "an essential ingredient",
+        "zh": "基本因素"
+      }
+    ]
+  },
+  "malaria": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "疟疾"
+      }
+    ],
+    "phrases": []
+  },
+  "melt": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "熔化；溶解"
+      }
+    ],
+    "phrases": []
+  },
+  "modest": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "谦虚的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a modest attitude",
+        "zh": "谦虚的态度"
+      }
+    ]
+  },
+  "nursery": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "托儿所"
+      }
+    ],
+    "phrases": []
+  },
+  "parasite": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "寄生虫"
+      }
+    ],
+    "phrases": []
+  },
+  "plague": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "折磨"
+      },
+      {
+        "pos": "n",
+        "zh": "瘟疫"
+      }
+    ],
+    "phrases": []
+  },
+  "prescription": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "药方"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a folk prescription",
+        "zh": "偏方；民间药方"
+      },
+      {
+        "en": "make up a prescription",
+        "zh": "配药，调剂"
+      }
+    ]
+  },
+  "recipe": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "处方"
+      }
+    ],
+    "phrases": []
+  },
+  "remedy": {
+    "collocations": [
+      "effective",
+      "folk",
+      "herbal"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "治疗法"
+      },
+      {
+        "pos": "n",
+        "zh": "纠正方法；补救方法"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a herbal remedy",
+        "zh": "草药"
+      },
+      {
+        "en": "a remedy for",
+        "zh": "解决……的办法"
+      }
+    ]
+  },
+  "resistance": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "耐药性"
+      },
+      {
+        "pos": "n",
+        "zh": "抵抗；反对"
+      }
+    ],
+    "phrases": []
+  },
+  "screen": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "筛选"
+      },
+      {
+        "pos": "n",
+        "zh": "屏幕；电影银幕"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a computer screen",
+        "zh": "计算机屏幕"
+      }
+    ]
+  },
+  "soak": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "浸泡"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "soak in the bath",
+        "zh": "泡个澡"
+      },
+      {
+        "en": "soak sth. in ...",
+        "zh": "将某物浸泡在……"
+      }
+    ]
+  },
+  "strain": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "（植物的）品种；（疾病的）类型"
+      },
+      {
+        "pos": "v",
+        "zh": "扭伤，拉伤"
+      },
+      {
+        "pos": "n",
+        "zh": "压力；重负"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "put a strain on",
+        "zh": "对……施加压力"
+      },
+      {
+        "en": "strain a muscle",
+        "zh": "拉伤肌肉"
+      }
+    ]
+  },
+  "subside": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "平息；减弱"
+      }
+    ],
+    "phrases": []
+  },
+  "synthetic": {
+    "collocations": [
+      "fibre",
+      "material"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "合成的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "synthetic material",
+        "zh": "合成材料"
+      },
+      {
+        "en": "synthetic fibre",
+        "zh": "合成纤维"
+      }
+    ]
+  }
+}

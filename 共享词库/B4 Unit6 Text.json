@@ -1,0 +1,678 @@
+{
+  "access": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "接近；使用的权利"
+      },
+      {
+        "pos": "n",
+        "zh": "通道；入径"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "have access to",
+        "zh": "有机会接触……"
+      }
+    ]
+  },
+  "accidental": {
+    "collocations": [
+      "damage",
+      "death"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "偶然的；意外的"
+      }
+    ],
+    "phrases": []
+  },
+  "aid": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "帮助，支持"
+      },
+      {
+        "pos": "n",
+        "zh": "帮助"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "aid sb. in sth.",
+        "zh": "帮助某人做某事"
+      },
+      {
+        "en": "financial aid",
+        "zh": "经济援助"
+      }
+    ]
+  },
+  "avoid": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "避免"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "avoid doing sth.",
+        "zh": "避免做某事"
+      }
+    ]
+  },
+  "build": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "建筑；建造；创立"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "build a road",
+        "zh": "修建道路"
+      }
+    ]
+  },
+  "burn": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "烧；燃烧；着火"
+      },
+      {
+        "pos": "n",
+        "zh": "烧伤；灼伤"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "burn out",
+        "zh": "烧坏；烧尽；不再热衷"
+      },
+      {
+        "en": "burn up",
+        "zh": "烧起来；烧掉；发怒"
+      }
+    ]
+  },
+  "clinical": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "临床的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a clinical trial",
+        "zh": "临床试验"
+      }
+    ]
+  },
+  "comparable": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "相似的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be comparable to/with ...",
+        "zh": "比得上……"
+      },
+      {
+        "en": "be comparable to",
+        "zh": "比得上……"
+      }
+    ]
+  },
+  "concern": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "担心，忧虑"
+      },
+      {
+        "pos": "v",
+        "zh": "使担忧；使挂念"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "public concern",
+        "zh": "公众关注"
+      },
+      {
+        "en": "concern oneself with",
+        "zh": "关注......; 担心......"
+      }
+    ]
+  },
+  "consideration": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "考虑"
+      },
+      {
+        "pos": "n",
+        "zh": "体贴，体谅"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "under consideration",
+        "zh": "在考虑中"
+      },
+      {
+        "en": "take … into consideration",
+        "zh": "考虑到……"
+      },
+      {
+        "en": "careful consideration",
+        "zh": "深思熟虑"
+      }
+    ]
+  },
+  "decrease": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "减少"
+      },
+      {
+        "pos": "v",
+        "zh": "减少；减小；降低"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a decrease in ...",
+        "zh": "在......方面的减少"
+      },
+      {
+        "en": "decrease from to",
+        "zh": "从…...减少到…..."
+      },
+      {
+        "en": "a decrease in",
+        "zh": "在......方面的减少"
+      }
+    ]
+  },
+  "destructive": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "破坏的；毁灭性的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a destructive war",
+        "zh": "毁灭性的战争"
+      },
+      {
+        "en": "the destructive power",
+        "zh": "毁灭性的力量"
+      }
+    ]
+  },
+  "disabled": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "残疾的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "physically disabled",
+        "zh": "有生理残疾的"
+      },
+      {
+        "en": "disabled people",
+        "zh": "残疾人"
+      }
+    ]
+  },
+  "encounter": {
+    "collocations": [
+      "difficulties",
+      "resistance"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "遭遇；面临"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "encounter resistance",
+        "zh": "遭到反对"
+      }
+    ]
+  },
+  "enhance": {
+    "collocations": [
+      "ability",
+      "efficiency"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "提高，增加，加强"
+      }
+    ],
+    "phrases": []
+  },
+  "existence": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "存在"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "in existence",
+        "zh": "存在"
+      },
+      {
+        "en": "come into existence",
+        "zh": "成立，出现"
+      }
+    ]
+  },
+  "guideline": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "指南；准则"
+      }
+    ],
+    "phrases": []
+  },
+  "institution": {
+    "collocations": [
+      "educational",
+      "financial"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "制度，机制；习俗"
+      },
+      {
+        "pos": "n",
+        "zh": "机构"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the institution of marriage",
+        "zh": "婚姻制度"
+      }
+    ]
+  },
+  "integrate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "使结合，使成一体"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "integrate … with ...",
+        "zh": "使……与……结合"
+      },
+      {
+        "en": "integrate with",
+        "zh": "使……与……结合"
+      }
+    ]
+  },
+  "moral": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "道义上的；道德上的"
+      },
+      {
+        "pos": "n",
+        "zh": "道德规范；品德；品行"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "moral responsibility",
+        "zh": "道德责任"
+      },
+      {
+        "en": "moral standards",
+        "zh": "道德标准"
+      },
+      {
+        "en": "public morals",
+        "zh": "公德"
+      }
+    ]
+  },
+  "pose": {
+    "collocations": [
+      "challenge",
+      "threat"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "形成；构成"
+      },
+      {
+        "pos": "n",
+        "zh": "姿势，姿态"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "pose a threat",
+        "zh": "构成威胁"
+      },
+      {
+        "en": "pose a challenge",
+        "zh": "构成挑战"
+      }
+    ]
+  },
+  "potential": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "潜在的，可能的"
+      },
+      {
+        "pos": "n",
+        "zh": "潜力，潜能"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "potential customers",
+        "zh": "潜在的顾客"
+      },
+      {
+        "en": "a potential disaster",
+        "zh": "潜在的灾难"
+      }
+    ]
+  },
+  "renewable": {
+    "collocations": [
+      "energy",
+      "resources"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "可再生的；可更新的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "renewable energy",
+        "zh": "可再生能源"
+      },
+      {
+        "en": "renewable resources",
+        "zh": "可再生资源"
+      }
+    ]
+  },
+  "result": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "（随之）产生；（随之）发生"
+      },
+      {
+        "pos": "n",
+        "zh": "结果；后果；成果；效果"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "result from ...",
+        "zh": "由……产生，因……发生"
+      },
+      {
+        "en": "result in ...",
+        "zh": "造成……"
+      },
+      {
+        "en": "result from",
+        "zh": "由……产生，因……发生"
+      }
+    ]
+  },
+  "revise": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "修订；修改"
+      }
+    ],
+    "phrases": []
+  },
+  "similar": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "相像的；相仿的；类似的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be similar in ...",
+        "zh": "在……方面相似"
+      },
+      {
+        "en": "be similar to ...",
+        "zh": "与……相似"
+      },
+      {
+        "en": "be similar in",
+        "zh": "在……方面相似"
+      }
+    ]
+  },
+  "statistics": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "数据，统计资料"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "official statistics",
+        "zh": "官方统计"
+      }
+    ]
+  },
+  "stride": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "进步；进展"
+      },
+      {
+        "pos": "v",
+        "zh": "大步走；阔步走"
+      },
+      {
+        "pos": "n",
+        "zh": "大步，阔步；步幅"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "make great strides in sth.",
+        "zh": "在某事上取得巨大进展"
+      },
+      {
+        "en": "stride across",
+        "zh": "跨过……"
+      }
+    ]
+  },
+  "surpass": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "超越，胜过"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "surpass one's expectations",
+        "zh": "超过某人的预期"
+      }
+    ]
+  },
+  "trend": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "趋势；倾向；动向"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a growing trend",
+        "zh": "日益显著的趋势"
+      },
+      {
+        "en": "an economic trend",
+        "zh": "经济趋势"
+      }
+    ]
+  },
+  "vary": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "变化，改变"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "vary between ... and ...",
+        "zh": "由…...到…...情况不等"
+      },
+      {
+        "en": "vary with ...",
+        "zh": "随......而变化"
+      },
+      {
+        "en": "vary in ...",
+        "zh": "在…...方面有差异"
+      },
+      {
+        "en": "vary in",
+        "zh": "在…...方面有差异"
+      }
+    ]
+  },
+  "violence": {
+    "collocations": [
+      "acts",
+      "crimes",
+      "domestic"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "暴力，暴行"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "domestic violence",
+        "zh": "家庭暴力"
+      },
+      {
+        "en": "acts of violence",
+        "zh": "暴力行为"
+      },
+      {
+        "en": "crimes of violence",
+        "zh": "暴力犯罪"
+      }
+    ]
+  },
+  "voice": {
+    "collocations": [
+      "complaints",
+      "objections"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "表达，表示"
+      },
+      {
+        "pos": "n",
+        "zh": "嗓音；歌声；说话声"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "voice objections",
+        "zh": "表示反对"
+      },
+      {
+        "en": "voice complaints",
+        "zh": "表示不满"
+      },
+      {
+        "en": "raise one's voice",
+        "zh": "提高嗓门"
+      }
+    ]
+  }
+}

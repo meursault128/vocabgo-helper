@@ -1,0 +1,369 @@
+{
+  "absorb": {
+    "collocations": [
+      "heat",
+      "water"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "吸收，吸取"
+      },
+      {
+        "pos": "v",
+        "zh": "吸引……的注意"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "absorb heat",
+        "zh": "吸收热量"
+      }
+    ]
+  },
+  "apology": {
+    "collocations": [
+      "accept",
+      "letter",
+      "sincere"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "道歉"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a letter of apology",
+        "zh": "道歉信"
+      },
+      {
+        "en": "accept an apology",
+        "zh": "接受道歉"
+      },
+      {
+        "en": "make an apology to sb.",
+        "zh": "向某人道歉"
+      }
+    ]
+  },
+  "blame": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "（对坏事应负的）责任"
+      },
+      {
+        "pos": "v",
+        "zh": "责怪；归咎于"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "take the blame",
+        "zh": "承担过错"
+      },
+      {
+        "en": "put the blame on ...",
+        "zh": "归咎于……"
+      },
+      {
+        "en": "be blamed for",
+        "zh": "因……被责备"
+      }
+    ]
+  },
+  "circumstance": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "条件，环境，状况"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "under/in the circumstances",
+        "zh": "在这种情况下"
+      },
+      {
+        "en": "under/in no circumstances",
+        "zh": "绝不；无论如何不"
+      },
+      {
+        "en": "under the circumstances",
+        "zh": "在这种情况下"
+      }
+    ]
+  },
+  "cuisine": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "烹饪（法），佳肴"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "cuisine culture",
+        "zh": "饮食文化"
+      },
+      {
+        "en": "Chinese cuisine",
+        "zh": "中餐"
+      }
+    ]
+  },
+  "diagnose": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "诊断（疾病）；判断（问题的原因）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "diagnose a disease",
+        "zh": "诊断疾病"
+      },
+      {
+        "en": "diagnose a problem",
+        "zh": "判断问题"
+      },
+      {
+        "en": "diagnose as …",
+        "zh": "诊断为……"
+      }
+    ]
+  },
+  "maneuver": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "巧妙地移动"
+      },
+      {
+        "pos": "n",
+        "zh": "移动，运动"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a complicated maneuver",
+        "zh": "复杂的移动"
+      }
+    ]
+  },
+  "optimize": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "优化"
+      },
+      {
+        "pos": "v",
+        "zh": "充分利用"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "optimize the system",
+        "zh": "优化系统"
+      },
+      {
+        "en": "optimize the treatment",
+        "zh": "优化治疗方案"
+      },
+      {
+        "en": "optimize the effects",
+        "zh": "优化效率"
+      },
+      {
+        "en": "optimize the time",
+        "zh": "充分利用时间"
+      }
+    ]
+  },
+  "pollute": {
+    "collocations": [
+      "air",
+      "environment",
+      "water"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "污染"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "pollute the air",
+        "zh": "污染空气"
+      },
+      {
+        "en": "pollute the water",
+        "zh": "污染水源"
+      },
+      {
+        "en": "pollute the environment",
+        "zh": "污染环境"
+      },
+      {
+        "en": "be polluted by …",
+        "zh": "被……所污染"
+      },
+      {
+        "en": "be polluted by",
+        "zh": "被……所污染"
+      }
+    ]
+  },
+  "protein": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "蛋白质"
+      }
+    ],
+    "phrases": []
+  },
+  "provoke": {
+    "collocations": [
+      "controversy",
+      "laughter",
+      "reaction"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "激起，引起"
+      },
+      {
+        "pos": "v",
+        "zh": "挑衅；激怒"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "provoke controversy",
+        "zh": "引发争议"
+      }
+    ]
+  },
+  "reaction": {
+    "collocations": [
+      "chain",
+      "chemical"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "反应，回应"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a chain reaction",
+        "zh": "连锁反应"
+      },
+      {
+        "en": "a chemical reaction",
+        "zh": "化学反应"
+      }
+    ]
+  },
+  "reproduce": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "复制，重现"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "reproduce perfectly",
+        "zh": "完美地再现"
+      }
+    ]
+  },
+  "responsibility": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "责任"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "social responsibility",
+        "zh": "社会责任"
+      },
+      {
+        "en": "take responsibility for ...",
+        "zh": "对……负责"
+      }
+    ]
+  },
+  "reward": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "奖励"
+      },
+      {
+        "pos": "v",
+        "zh": "奖励"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "deserve a reward",
+        "zh": "值得奖励"
+      },
+      {
+        "en": "be rewarded with",
+        "zh": "被奖励……"
+      }
+    ]
+  },
+  "transcript": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "文字记录"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a transcript of a talk",
+        "zh": "会谈记录"
+      },
+      {
+        "en": "a transcript of records",
+        "zh": "录音文本"
+      }
+    ]
+  },
+  "uncommon": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "不寻常的，罕有的"
+      }
+    ],
+    "phrases": []
+  }
+}

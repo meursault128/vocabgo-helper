@@ -1,0 +1,122 @@
+{
+  "contradict": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "与……相矛盾"
+      }
+    ],
+    "phrases": []
+  },
+  "dramatically": {
+    "collocations": [
+      "change",
+      "decrease",
+      "increase"
+    ],
+    "meanings": [
+      {
+        "pos": "adv",
+        "zh": "剧烈地；明显地"
+      },
+      {
+        "pos": "adv",
+        "zh": "戏剧性地；夸张地"
+      }
+    ],
+    "phrases": []
+  },
+  "emergence": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "兴起；出现"
+      }
+    ],
+    "phrases": []
+  },
+  "federation": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "联盟"
+      },
+      {
+        "pos": "n",
+        "zh": "联邦制国家；联邦"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the Russian Federation",
+        "zh": "俄罗斯联邦"
+      }
+    ]
+  },
+  "forecast": {
+    "collocations": [
+      "future",
+      "weather"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "预测，预报"
+      },
+      {
+        "pos": "n",
+        "zh": "预测，预报"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a sales forecast",
+        "zh": "销售预测"
+      }
+    ]
+  },
+  "reject": {
+    "collocations": [
+      "argument",
+      "claim"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "拒绝，抵制"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "reject a claim",
+        "zh": "拒绝一项要求"
+      },
+      {
+        "en": "reject an argument",
+        "zh": "拒绝接受一个论点"
+      }
+    ]
+  },
+  "total": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "总计"
+      },
+      {
+        "pos": "adj",
+        "zh": "总的；总计的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the total number",
+        "zh": "总数"
+      }
+    ]
+  }
+}

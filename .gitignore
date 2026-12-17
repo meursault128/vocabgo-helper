@@ -1,0 +1,18 @@
+# Local runtime data, caches, logs, audio, and API keys (never commit)
+data/
+env/data/
+llm_local.json
+.env
+.env.*
+
+# Python virtual environments & bytecode
+.venv/
+env/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Temporary files & release archives
+*.tmp
+*.log
+*.wav
+*.zip

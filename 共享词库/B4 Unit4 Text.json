@@ -1,0 +1,587 @@
+{
+  "arrange": {
+    "collocations": [
+      "appointment",
+      "meeting"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "安排；准备"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "arrange a meeting",
+        "zh": "安排会议"
+      },
+      {
+        "en": "arrange an appointment",
+        "zh": "安排会面"
+      }
+    ]
+  },
+  "atomic": {
+    "collocations": [
+      "bomb",
+      "energy"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "原子的"
+      },
+      {
+        "pos": "adj",
+        "zh": "原子能的"
+      }
+    ],
+    "phrases": []
+  },
+  "award": {
+    "collocations": [
+      "ceremony",
+      "receive"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "授予"
+      },
+      {
+        "pos": "n",
+        "zh": "奖；奖品"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "award sb. sth.",
+        "zh": "授予某人某物"
+      },
+      {
+        "en": "award sth. to sb.",
+        "zh": "给某人授予某物"
+      }
+    ]
+  },
+  "brilliant": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "有才华的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a brilliant performance",
+        "zh": "出色的表演"
+      },
+      {
+        "en": "a brilliant invention",
+        "zh": "杰出的发明"
+      }
+    ]
+  },
+  "coin": {
+    "collocations": [
+      "phrase",
+      "word"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "杜撰，创造"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "coin a phrase",
+        "zh": "编造新短语"
+      },
+      {
+        "en": "coin a word",
+        "zh": "创造新词"
+      }
+    ]
+  },
+  "conclusion": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "结论"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "come to a conclusion",
+        "zh": "得出结论"
+      },
+      {
+        "en": "draw a conclusion",
+        "zh": "得出结论"
+      },
+      {
+        "en": "a reasonable conclusion",
+        "zh": "合理的结论"
+      }
+    ]
+  },
+  "contribution": {
+    "collocations": [
+      "generous",
+      "significant"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "贡献"
+      },
+      {
+        "pos": "n",
+        "zh": "捐款；捐资"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "make a contribution to ...",
+        "zh": "为……做出贡献"
+      },
+      {
+        "en": "make a contribution to",
+        "zh": "为……做出贡献"
+      }
+    ]
+  },
+  "detect": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "探测；察觉"
+      }
+    ],
+    "phrases": []
+  },
+  "donate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "捐献；捐赠"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "donate … to ...",
+        "zh": "向……捐赠……"
+      },
+      {
+        "en": "donate to",
+        "zh": "向……捐赠……"
+      }
+    ]
+  },
+  "emission": {
+    "collocations": [
+      "carbon",
+      "exhaust"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "发射（物），散发"
+      }
+    ],
+    "phrases": []
+  },
+  "emit": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "发出，放射"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "emit energy",
+        "zh": "释放能量"
+      },
+      {
+        "en": "emit light and heat",
+        "zh": "发光发热"
+      }
+    ]
+  },
+  "exposure": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "暴露"
+      },
+      {
+        "pos": "n",
+        "zh": "曝光；揭发"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "exposure to …",
+        "zh": "暴露在……下"
+      },
+      {
+        "en": "exposure to",
+        "zh": "暴露在……下"
+      }
+    ]
+  },
+  "extract": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "提取"
+      },
+      {
+        "pos": "v",
+        "zh": "摘录，节选"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be extracted from …",
+        "zh": "从……提取"
+      },
+      {
+        "en": "extract from",
+        "zh": "从……摘录……"
+      },
+      {
+        "en": "be extracted from",
+        "zh": "从……提取"
+      }
+    ]
+  },
+  "fragment": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "碎片，片段"
+      }
+    ],
+    "phrases": []
+  },
+  "grant": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "助学金，专用拨款；赠款"
+      },
+      {
+        "pos": "v",
+        "zh": "同意；准予"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a student grant",
+        "zh": "学生助学金"
+      },
+      {
+        "en": "a research grant",
+        "zh": "科研经费"
+      },
+      {
+        "en": "grant sb. sth.",
+        "zh": "给予某人某物"
+      }
+    ]
+  },
+  "hypothesis": {
+    "collocations": [
+      "confirm",
+      "formulate"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "假设"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "formulate a hypothesis",
+        "zh": "提出假设"
+      },
+      {
+        "en": "confirm a hypothesis",
+        "zh": "证实假设"
+      }
+    ]
+  },
+  "instrument": {
+    "collocations": [
+      "musical",
+      "stringed",
+      "surgical"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "仪器"
+      },
+      {
+        "pos": "n",
+        "zh": "乐器"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a surgical instrument",
+        "zh": "外科器械"
+      },
+      {
+        "en": "a scientific instrument",
+        "zh": "科学仪器"
+      }
+    ]
+  },
+  "intense": {
+    "collocations": [
+      "cold",
+      "competition",
+      "heat"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "强烈的"
+      },
+      {
+        "pos": "adj",
+        "zh": "紧张的；激烈的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "intense heat",
+        "zh": "酷热"
+      },
+      {
+        "en": "intense cold",
+        "zh": "严寒"
+      },
+      {
+        "en": "intense interest",
+        "zh": "浓厚的兴趣"
+      }
+    ]
+  },
+  "intrigue": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "激起……的兴趣或好奇心"
+      },
+      {
+        "pos": "n",
+        "zh": "阴谋；诡计"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "political intrigue",
+        "zh": "政治阴谋"
+      }
+    ]
+  },
+  "isolate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "使离析"
+      },
+      {
+        "pos": "v",
+        "zh": "使孤立；使隔离"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be isolated by",
+        "zh": "被……隔绝"
+      }
+    ]
+  },
+  "nominate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "提名；推荐"
+      },
+      {
+        "pos": "v",
+        "zh": "任命；指定"
+      }
+    ],
+    "phrases": []
+  },
+  "portable": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "手提的，便携式的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a portable computer",
+        "zh": "便携式计算机"
+      },
+      {
+        "en": "a portable radio",
+        "zh": "便携式收音机"
+      }
+    ]
+  },
+  "property": {
+    "collocations": [
+      "intellectual",
+      "medicinal"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "属性；性质"
+      },
+      {
+        "pos": "n",
+        "zh": "所有物；财产"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a medicinal property",
+        "zh": "药物效用"
+      },
+      {
+        "en": "public property",
+        "zh": "公共财产"
+      }
+    ]
+  },
+  "purify": {
+    "collocations": [
+      "air",
+      "water"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "净化"
+      }
+    ],
+    "phrases": []
+  },
+  "register": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "注册；登记"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "register for …",
+        "zh": "为……注册"
+      },
+      {
+        "en": "register a birth",
+        "zh": "登记出生"
+      },
+      {
+        "en": "register a company",
+        "zh": "注册公司"
+      },
+      {
+        "en": "register a trademark",
+        "zh": "注册商标"
+      },
+      {
+        "en": "register a marriage",
+        "zh": "登记结婚"
+      }
+    ]
+  },
+  "stir": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "搅拌"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "stir … into …",
+        "zh": "将……搅进……"
+      },
+      {
+        "en": "stir into",
+        "zh": "将……搅进……"
+      }
+    ]
+  },
+  "subsist": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "维持生活，度日"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "subsist on …",
+        "zh": "靠……生存"
+      },
+      {
+        "en": "subsist on",
+        "zh": "靠……生存"
+      }
+    ]
+  },
+  "suspect": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "怀疑；猜想"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "suspect sb. of …",
+        "zh": "怀疑某人犯有……罪"
+      },
+      {
+        "en": "suspect sb. of doing sth.",
+        "zh": "怀疑某人做了某事"
+      },
+      {
+        "en": "suspect sb. of",
+        "zh": "怀疑某人犯有……罪"
+      }
+    ]
+  }
+}

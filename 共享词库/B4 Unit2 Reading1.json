@@ -1,0 +1,513 @@
+{
+  "adventurous": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "有冒险精神的；大胆开拓的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "adventurous spirit",
+        "zh": "冒险精神"
+      },
+      {
+        "en": "an adventurous traveler",
+        "zh": "喜欢探险的旅游者"
+      }
+    ]
+  },
+  "alleviation": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "减轻，缓和"
+      }
+    ],
+    "phrases": []
+  },
+  "bold": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "大胆自信的；勇敢的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be so bold as to do sth.",
+        "zh": "冒昧地去做某事"
+      }
+    ]
+  },
+  "bumper": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "丰收的；丰盛的"
+      },
+      {
+        "pos": "n",
+        "zh": "保险杠"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a bumper crop",
+        "zh": "丰收"
+      },
+      {
+        "en": "a bumper year",
+        "zh": "丰收年"
+      }
+    ]
+  },
+  "capable": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "有能力的；能干的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be capable of doing sth.",
+        "zh": "有能力做某事"
+      },
+      {
+        "en": "a capable leader",
+        "zh": "有能力的领导者"
+      }
+    ]
+  },
+  "characteristic": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "特色；特征"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a genetic characteristic",
+        "zh": "遗传特征"
+      }
+    ]
+  },
+  "classification": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "分类；类别；种类"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a classification system",
+        "zh": "分类系统"
+      }
+    ]
+  },
+  "consecutive": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "连续的；不间断的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "consecutive victories",
+        "zh": "连胜"
+      },
+      {
+        "en": "consecutive numbers",
+        "zh": "连号"
+      }
+    ]
+  },
+  "cooperation": {
+    "collocations": [
+      "economic",
+      "international"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "合作，协作；配合"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "economic cooperation",
+        "zh": "经济合作"
+      },
+      {
+        "en": "international cooperation",
+        "zh": "国际合作"
+      }
+    ]
+  },
+  "democratic": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "民主的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a democratic country",
+        "zh": "民主国家"
+      },
+      {
+        "en": "a democratic system",
+        "zh": "民主制度"
+      }
+    ]
+  },
+  "eradicate": {
+    "collocations": [
+      "disease",
+      "poverty",
+      "racism"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "消灭；灭绝；根除"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "eradicate poverty",
+        "zh": "消除贫困"
+      },
+      {
+        "en": "eradicate racism",
+        "zh": "消除种族歧视"
+      }
+    ]
+  },
+  "famine": {
+    "collocations": [
+      "severe",
+      "widespread"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "饥馑；饥荒"
+      }
+    ],
+    "phrases": []
+  },
+  "farewell": {
+    "collocations": [
+      "dinner",
+      "speech"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "告别；辞行"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a farewell party",
+        "zh": "欢送会；惜别会"
+      },
+      {
+        "en": "a farewell dinner",
+        "zh": "送别宴"
+      },
+      {
+        "en": "a farewell speech",
+        "zh": "告别演讲；告别词"
+      }
+    ]
+  },
+  "harmonious": {
+    "collocations": [
+      "relationship",
+      "society"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "融洽的；和谐的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a harmonious relationship",
+        "zh": "融洽的关系"
+      },
+      {
+        "en": "a harmonious society",
+        "zh": "和谐社会"
+      }
+    ]
+  },
+  "impoverished": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "贫困的；赤贫的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "impoverished areas",
+        "zh": "贫困地区"
+      }
+    ]
+  },
+  "milestone": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "里程碑"
+      }
+    ],
+    "phrases": []
+  },
+  "modernization": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "现代化"
+      }
+    ],
+    "phrases": []
+  },
+  "output": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "产量，输出量"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "oil output",
+        "zh": "石油产量"
+      },
+      {
+        "en": "food output",
+        "zh": "粮食产量"
+      },
+      {
+        "en": "increase output",
+        "zh": "增加产量"
+      },
+      {
+        "en": "annual output",
+        "zh": "年产量"
+      }
+    ]
+  },
+  "populous": {
+    "collocations": [
+      "city",
+      "country"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "人口众多的；人口稠密的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a populous country",
+        "zh": "人口大国"
+      },
+      {
+        "en": "a populous area",
+        "zh": "人口稠密地区"
+      }
+    ]
+  },
+  "pursuit": {
+    "collocations": [
+      "hot",
+      "knowledge"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "追求；寻求"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "in pursuit of ...",
+        "zh": "追寻……"
+      },
+      {
+        "en": "in hot pursuit",
+        "zh": "穷追不舍"
+      },
+      {
+        "en": "in pursuit of",
+        "zh": "追寻……"
+      }
+    ]
+  },
+  "renew": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "重新开始"
+      }
+    ],
+    "phrases": []
+  },
+  "slew": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "许多；大量"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a slew of …",
+        "zh": "大量的……"
+      },
+      {
+        "en": "a slew of",
+        "zh": "大量的……"
+      }
+    ]
+  },
+  "surpass": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "超过；胜过；优于"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "surpass one's expectations",
+        "zh": "超过某人的预期"
+      },
+      {
+        "en": "surpass sb. in speed",
+        "zh": "在速度上超过某人"
+      }
+    ]
+  },
+  "threshold": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "开端；临界点"
+      },
+      {
+        "pos": "n",
+        "zh": "门槛"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the tax threshold",
+        "zh": "税收起征点"
+      },
+      {
+        "en": "on the threshold of …",
+        "zh": "在……的开端"
+      },
+      {
+        "en": "cross the threshold",
+        "zh": "跨过门槛"
+      },
+      {
+        "en": "on the threshold of",
+        "zh": "在……的开端"
+      }
+    ]
+  },
+  "tribute": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "致敬；颂词；献礼"
+      },
+      {
+        "pos": "n",
+        "zh": "体现；证明"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "pay tribute to sb.",
+        "zh": "对某人表示敬意；称赞某人"
+      },
+      {
+        "en": "be a tribute to",
+        "zh": "是……的体现"
+      }
+    ]
+  },
+  "uphold": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "拥护；维护"
+      }
+    ],
+    "phrases": []
+  },
+  "vision": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "愿景；设想"
+      },
+      {
+        "pos": "n",
+        "zh": "视力；视觉；视野"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "blurred vision",
+        "zh": "视力模糊"
+      }
+    ]
+  },
+  "vitality": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "活力；生机"
+      }
+    ],
+    "phrases": []
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "activate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "启动；激活"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "activate a device",
+        "zh": "激活设备"
+      },
+      {
+        "en": "activate an account",
+        "zh": "激活账户"
+      }
+    ]
+  },
+  "arise": {
+    "collocations": [
+      "problem",
+      "situation"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "发生；出现"
+      },
+      {
+        "pos": "v",
+        "zh": "（由……）产生，引起"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "arise from",
+        "zh": "由……引起"
+      }
+    ]
+  },
+  "assemble": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "组装；装配"
+      },
+      {
+        "pos": "v",
+        "zh": "（使）集合；聚集"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "assemble the parts",
+        "zh": "组装零件"
+      },
+      {
+        "en": "assemble an army",
+        "zh": "调集军队"
+      }
+    ]
+  },
+  "assortment": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "各式各样"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "an assortment of …",
+        "zh": "各式各样……"
+      },
+      {
+        "en": "an assortment of",
+        "zh": "各式各样……"
+      }
+    ]
+  },
+  "autonomous": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "自主的，无需人控制的"
+      }
+    ],
+    "phrases": []
+  },
+  "benefit": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "有益于；获益"
+      },
+      {
+        "pos": "n",
+        "zh": "好处；益处"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "benefit from …",
+        "zh": "从……中获益"
+      },
+      {
+        "en": "benefit from",
+        "zh": "从……中获益"
+      },
+      {
+        "en": "be of benefit to sb.",
+        "zh": "对某人有益"
+      }
+    ]
+  },
+  "boost": {
+    "collocations": [
+      "confidence",
+      "morale",
+      "profits"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "提高，促进"
+      },
+      {
+        "pos": "v",
+        "zh": "使增长；推动"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "get a boost",
+        "zh": "得到提升"
+      }
+    ]
+  },
+  "boundary": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "界限"
+      },
+      {
+        "pos": "n",
+        "zh": "分界线；边界"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "national boundaries",
+        "zh": "国界"
+      }
+    ]
+  },
+  "command": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "命令"
+      },
+      {
+        "pos": "v",
+        "zh": "命令"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "command sb. to do sth.",
+        "zh": "命令某人去做某事"
+      }
+    ]
+  },
+  "commercial": {
+    "collocations": [
+      "film",
+      "tv",
+      "vehicle"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "商业的；贸易的"
+      },
+      {
+        "pos": "n",
+        "zh": "商业广告"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a commercial vehicle",
+        "zh": "商用车辆"
+      },
+      {
+        "en": "a commercial bank",
+        "zh": "商业银行"
+      }
+    ]
+  },
+  "convention": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "习俗；惯例；常规"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "social conventions",
+        "zh": "社会习俗"
+      }
+    ]
+  },
+  "current": {
+    "collocations": [
+      "strong",
+      "tidal",
+      "trends"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "现时的；当前的；进行中的"
+      },
+      {
+        "pos": "n",
+        "zh": "水流，潮流"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "current trends",
+        "zh": "目前趋势"
+      },
+      {
+        "en": "the current situation",
+        "zh": "现状"
+      },
+      {
+        "en": "the current price",
+        "zh": "现行价格"
+      }
+    ]
+  },
+  "delivery": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "投递，交付"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "express delivery",
+        "zh": "快递"
+      },
+      {
+        "en": "cash on delivery",
+        "zh": "货到付款"
+      }
+    ]
+  },
+  "distinct": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "不同的；个别的"
+      },
+      {
+        "pos": "adj",
+        "zh": "清楚的；明显的；确切的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "distinct types",
+        "zh": "不同类型"
+      },
+      {
+        "en": "distinct categories",
+        "zh": "不同类别"
+      },
+      {
+        "en": "be distinct from …",
+        "zh": "与……不同"
+      },
+      {
+        "en": "distinct improvement",
+        "zh": "明显的进步"
+      }
+    ]
+  },
+  "evolve": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "（使）逐步发展；（使）演化"
+      },
+      {
+        "pos": "v",
+        "zh": "进化；演变"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "evolve from ...",
+        "zh": "从……演化而来"
+      },
+      {
+        "en": "evolve into ...",
+        "zh": "逐渐发展成……"
+      },
+      {
+        "en": "evolve from",
+        "zh": "从……演化而来"
+      }
+    ]
+  },
+  "generous": {
+    "collocations": [
+      "donation",
+      "support"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "丰富的；大量的"
+      },
+      {
+        "pos": "adj",
+        "zh": "慷慨的，大方的"
+      }
+    ],
+    "phrases": []
+  },
+  "glow": {
+    "collocations": [
+      "soft",
+      "sunset"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "发出（微弱的）光"
+      },
+      {
+        "pos": "n",
+        "zh": "光亮；光辉"
+      }
+    ],
+    "phrases": []
+  },
+  "hail": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "生于，来自"
+      },
+      {
+        "pos": "v",
+        "zh": "赞扬，称颂"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "hail from ...",
+        "zh": "来自……"
+      },
+      {
+        "en": "hail from",
+        "zh": "来自……"
+      }
+    ]
+  },
+  "landscape": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "风景；景观"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "an urban landscape",
+        "zh": "都市景观"
+      },
+      {
+        "en": "an industrial landscape",
+        "zh": "工业景观"
+      }
+    ]
+  },
+  "mobile": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "非固定的；可移动的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a mobile phone",
+        "zh": "移动电话"
+      },
+      {
+        "en": "mobile equipment",
+        "zh": "可移动装备"
+      }
+    ]
+  },
+  "overnight": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adv",
+        "zh": "突然；一夜之间"
+      },
+      {
+        "pos": "adv",
+        "zh": "在夜间；在晚上"
+      }
+    ],
+    "phrases": []
+  },
+  "overseas": {
+    "collocations": [
+      "markets",
+      "travel"
+    ],
+    "meanings": [
+      {
+        "pos": "adv",
+        "zh": "在国外；在海外"
+      },
+      {
+        "pos": "adj",
+        "zh": "外国的；海外的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "travel overseas",
+        "zh": "去国外旅行"
+      },
+      {
+        "en": "overseas trade",
+        "zh": "海外贸易"
+      }
+    ]
+  },
+  "overtake": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "追上，超越"
+      },
+      {
+        "pos": "v",
+        "zh": "（不愉快的事）突然降临"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be overtaken by sth.",
+        "zh": "遭遇某事"
+      }
+    ]
+  },
+  "peer": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "同等的人；同龄人"
+      },
+      {
+        "pos": "v",
+        "zh": "仔细看；端详"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "peer pressure",
+        "zh": "同辈压力"
+      },
+      {
+        "en": "a peer group",
+        "zh": "同龄群体"
+      },
+      {
+        "en": "peer at",
+        "zh": "凝视……"
+      }
+    ]
+  },
+  "range": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "（在……范围内）变化"
+      },
+      {
+        "pos": "n",
+        "zh": "一系列"
+      },
+      {
+        "pos": "n",
+        "zh": "范围，界限，区间"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "range from … to …",
+        "zh": "在……到……的范围内变化"
+      },
+      {
+        "en": "a range of",
+        "zh": "一系列的……"
+      },
+      {
+        "en": "within the range of",
+        "zh": "在……范围内"
+      },
+      {
+        "en": "range from to",
+        "zh": "在……到……的范围内变化"
+      }
+    ]
+  },
+  "recognition": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "认识；识别；认出"
+      },
+      {
+        "pos": "n",
+        "zh": "承认；认可"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "beyond recognition",
+        "zh": "无法认出"
+      },
+      {
+        "en": "international recognition",
+        "zh": "国际认可"
+      }
+    ]
+  },
+  "roam": {
+    "collocations": [
+      "around",
+      "countryside"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "漫游；闲逛"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "roam the countryside",
+        "zh": "在乡间漫步"
+      }
+    ]
+  },
+  "seemingly": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adv",
+        "zh": "看似，表面上"
+      }
+    ],
+    "phrases": []
+  },
+  "slip": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "悄悄或匆匆（到某处）"
+      },
+      {
+        "pos": "v",
+        "zh": "滑；滑倒"
+      },
+      {
+        "pos": "v",
+        "zh": "滑落；脱落"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "slip out of …",
+        "zh": "溜出……"
+      },
+      {
+        "en": "slip over",
+        "zh": "滑倒"
+      },
+      {
+        "en": "slip out of",
+        "zh": "溜出……"
+      }
+    ]
+  },
+  "startling": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "惊人的"
+      }
+    ],
+    "phrases": []
+  },
+  "strip": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "除去；剥去"
+      },
+      {
+        "pos": "v",
+        "zh": "脱去，脱掉（衣服）"
+      },
+      {
+        "pos": "n",
+        "zh": "条；带"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "strip away …",
+        "zh": "揭穿……"
+      },
+      {
+        "en": "strip away",
+        "zh": "揭穿……"
+      },
+      {
+        "en": "a strip of paper",
+        "zh": "一张纸条"
+      },
+      {
+        "en": "strip off",
+        "zh": "脱去……"
+      }
+    ]
+  },
+  "summit": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "峰会；首脑会议"
+      },
+      {
+        "pos": "n",
+        "zh": "山顶；顶峰"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a summit conference",
+        "zh": "峰会"
+      }
+    ]
+  },
+  "urban": {
+    "collocations": [
+      "area",
+      "development",
+      "environment"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "城市的；城镇的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "an urban area",
+        "zh": "城镇地区"
+      },
+      {
+        "en": "urban life",
+        "zh": "城市生活"
+      }
+    ]
+  },
+  "virtual": {
+    "collocations": [
+      "certainty",
+      "reality"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "虚拟的；模拟的"
+      },
+      {
+        "pos": "adj",
+        "zh": "实质上的；实际上的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "virtual life",
+        "zh": "虚拟生活"
+      },
+      {
+        "en": "virtual reality",
+        "zh": "虚拟现实"
+      }
+    ]
+  }
+}

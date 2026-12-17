@@ -1,0 +1,772 @@
+{
+  "communicate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "联系；交流"
+      },
+      {
+        "pos": "v",
+        "zh": "传达；传递"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "communicate with sb.",
+        "zh": "与某人交流"
+      },
+      {
+        "en": "communicate sth. to sb.",
+        "zh": "把某事物传达给某人"
+      }
+    ]
+  },
+  "concise": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "简明的；简练的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a concise summary",
+        "zh": "简明扼要的总结"
+      }
+    ]
+  },
+  "confident": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "自信的；确信的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be confident of ...",
+        "zh": "确信......"
+      }
+    ]
+  },
+  "conform": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "遵守，遵从，符合"
+      },
+      {
+        "pos": "v",
+        "zh": "非常相似，一致"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "conform to ...",
+        "zh": "遵从……"
+      },
+      {
+        "en": "conform to",
+        "zh": "遵从……"
+      },
+      {
+        "en": "conform to",
+        "zh": "与……一致"
+      }
+    ]
+  },
+  "considerably": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adv",
+        "zh": "相当大的；在很大程度上"
+      }
+    ],
+    "phrases": []
+  },
+  "context": {
+    "collocations": [
+      "cultural",
+      "historical"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "场合；环境，背景"
+      },
+      {
+        "pos": "n",
+        "zh": "上下文"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "cultural context",
+        "zh": "文化环境"
+      },
+      {
+        "en": "social context",
+        "zh": "社会背景"
+      },
+      {
+        "en": "historical context",
+        "zh": "历史背景"
+      },
+      {
+        "en": "out of context",
+        "zh": "断章取义"
+      }
+    ]
+  },
+  "creep": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "爬行；缓慢地行进"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "creep into sth.",
+        "zh": "不知不觉的开始影响某事（或发生）"
+      }
+    ]
+  },
+  "disaster": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "灾难；灾害"
+      },
+      {
+        "pos": "n",
+        "zh": "不幸；祸患"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a natural disaster",
+        "zh": "自然灾害"
+      },
+      {
+        "en": "an air disaster",
+        "zh": "空难"
+      }
+    ]
+  },
+  "dump": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "与……结束恋爱关系"
+      },
+      {
+        "pos": "v",
+        "zh": "倾倒；丢弃；抛弃"
+      }
+    ],
+    "phrases": []
+  },
+  "economic": {
+    "collocations": [
+      "development",
+      "growth"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "经济（上）的"
+      },
+      {
+        "pos": "adj",
+        "zh": "简练的，节约的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "economic growth",
+        "zh": "经济增长"
+      },
+      {
+        "en": "economic development",
+        "zh": "经济发展"
+      }
+    ]
+  },
+  "effect": {
+    "collocations": [
+      "positive",
+      "side"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "效果；作用；结果"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a positive effect",
+        "zh": "积极的效果；明显效果"
+      },
+      {
+        "en": "side effect",
+        "zh": "副作用"
+      },
+      {
+        "en": "in effect",
+        "zh": "实际上；生效"
+      },
+      {
+        "en": "take effect",
+        "zh": "生效；起作用"
+      }
+    ]
+  },
+  "engagement": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "约定，约会"
+      },
+      {
+        "pos": "n",
+        "zh": "参与；投入"
+      },
+      {
+        "pos": "n",
+        "zh": "订婚；订婚期间"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "engagement with",
+        "zh": "参与"
+      },
+      {
+        "en": "announce an engagement",
+        "zh": "宣布订婚"
+      }
+    ]
+  },
+  "evolution": {
+    "collocations": [
+      "biological",
+      "human"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "演变；发展"
+      },
+      {
+        "pos": "n",
+        "zh": "进化"
+      }
+    ],
+    "phrases": []
+  },
+  "excel": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "胜过；优于"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "excel in …",
+        "zh": "擅长于……"
+      },
+      {
+        "en": "excel in",
+        "zh": "擅长于……"
+      }
+    ]
+  },
+  "executive": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "管理人员；经理"
+      },
+      {
+        "pos": "adj",
+        "zh": "管理的；执行的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a business executive",
+        "zh": "业务主管"
+      },
+      {
+        "en": "a chief executive",
+        "zh": "总经理，首席执行官"
+      },
+      {
+        "en": "a top executive",
+        "zh": "高层主管"
+      }
+    ]
+  },
+  "facial": {
+    "collocations": [
+      "expressions",
+      "recognition"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "面部的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "facial expressions",
+        "zh": "面部表情"
+      },
+      {
+        "en": "facial recognition",
+        "zh": "面部识别"
+      }
+    ]
+  },
+  "harsh": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "残酷的；严厉的；不友善的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "harsh criticism",
+        "zh": "严厉的批评"
+      }
+    ]
+  },
+  "impact": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "冲击，影响"
+      },
+      {
+        "pos": "v",
+        "zh": "产生影响"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "impact on ...",
+        "zh": "对……产生影响"
+      },
+      {
+        "en": "have an impact on",
+        "zh": "对……有影响"
+      },
+      {
+        "en": "impact on",
+        "zh": "对……产生影响"
+      }
+    ]
+  },
+  "link": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "连接；联系"
+      },
+      {
+        "pos": "v",
+        "zh": "连接；联系"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a link with ...",
+        "zh": "与……之间的联系"
+      },
+      {
+        "en": "a link between … and …",
+        "zh": "……和……之间的联系"
+      },
+      {
+        "en": "a link between and",
+        "zh": "……和……之间的联系"
+      },
+      {
+        "en": "link to",
+        "zh": "把……和……相联系"
+      }
+    ]
+  },
+  "misunderstand": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "误解；误会"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "misunderstand each other",
+        "zh": "互相误解对方"
+      },
+      {
+        "en": "misunderstand the meaning",
+        "zh": "误解意思"
+      },
+      {
+        "en": "misunderstand one's intention",
+        "zh": "误解某人的意图"
+      }
+    ]
+  },
+  "mood": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "情绪"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "in a bad mood",
+        "zh": "心情不好"
+      },
+      {
+        "en": "in a good mood",
+        "zh": "心情不错"
+      }
+    ]
+  },
+  "negative": {
+    "collocations": [
+      "attitude",
+      "effect"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "坏的，有害的"
+      },
+      {
+        "pos": "adj",
+        "zh": "消极的；悲观的"
+      },
+      {
+        "pos": "adj",
+        "zh": "否定的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a negative effect",
+        "zh": "负面的影响"
+      },
+      {
+        "en": "a negative reply",
+        "zh": "否定的回答"
+      }
+    ]
+  },
+  "personality": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "个性"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "an outgoing personality",
+        "zh": "开朗的性格"
+      },
+      {
+        "en": "a personality trait",
+        "zh": "性格特点"
+      }
+    ]
+  },
+  "priority": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "优先事项；最重要的事"
+      },
+      {
+        "pos": "n",
+        "zh": "优先（权）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a top priority",
+        "zh": "当务之急"
+      },
+      {
+        "en": "give priority to",
+        "zh": "优先考虑……"
+      }
+    ]
+  },
+  "qualify": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "修饰，限定"
+      },
+      {
+        "pos": "v",
+        "zh": "（使）有资格；合格"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "qualify as",
+        "zh": "取得......资格"
+      }
+    ]
+  },
+  "rare": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "罕见的，稀少的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a rare species",
+        "zh": "稀有物种"
+      },
+      {
+        "en": "a rare opportunity",
+        "zh": "难得的机会"
+      }
+    ]
+  },
+  "regression": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "倒退；退步"
+      }
+    ],
+    "phrases": []
+  },
+  "respond": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "作出反应"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "respond to …",
+        "zh": "对……作出回应"
+      },
+      {
+        "en": "respond with ...",
+        "zh": "以……回应"
+      },
+      {
+        "en": "respond to",
+        "zh": "对……作出回应"
+      }
+    ]
+  },
+  "signal": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "信号；暗号"
+      },
+      {
+        "pos": "v",
+        "zh": "发信号；示意"
+      },
+      {
+        "pos": "v",
+        "zh": "表明，表示"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a danger signal",
+        "zh": "危险信号"
+      },
+      {
+        "en": "a warning signal",
+        "zh": "警告信号"
+      },
+      {
+        "en": "signal to sb.",
+        "zh": "向某人示意"
+      }
+    ]
+  },
+  "span": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "持续时间；一段时间"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "life span",
+        "zh": "寿命"
+      }
+    ]
+  },
+  "specialize": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "专攻；专门从事"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "specialize in ...",
+        "zh": "专门从事……"
+      },
+      {
+        "en": "specialize in",
+        "zh": "专门从事……"
+      }
+    ]
+  },
+  "streamline": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "使简洁有效，简化"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "streamline a process",
+        "zh": "简化流程"
+      }
+    ]
+  },
+  "style": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "风格，文体"
+      },
+      {
+        "pos": "n",
+        "zh": "款式；流行式样"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "out of style",
+        "zh": "过时的"
+      }
+    ]
+  },
+  "switch": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "改变，转变"
+      },
+      {
+        "pos": "n",
+        "zh": "开关"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "switch from … to …",
+        "zh": "从……转换为……"
+      },
+      {
+        "en": "switch from to",
+        "zh": "从……转换为……"
+      },
+      {
+        "en": "a light switch",
+        "zh": "电灯开关"
+      }
+    ]
+  },
+  "tone": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "语气；腔调"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a tone of surprise",
+        "zh": "惊奇的口气"
+      },
+      {
+        "en": "in a/an ... tone",
+        "zh": "以……的语气"
+      }
+    ]
+  },
+  "vital": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "至关重要的；必不可少的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be of vital importance",
+        "zh": "至关重要"
+      },
+      {
+        "en": "a vital point",
+        "zh": "要点"
+      },
+      {
+        "en": "be vital to ...",
+        "zh": "对......至关重要"
+      }
+    ]
+  }
+}

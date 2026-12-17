@@ -1,0 +1,421 @@
+{
+  "abound": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "有大量；富于"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "abound in …",
+        "zh": "盛产于……；大量存在于……"
+      },
+      {
+        "en": "abound with …",
+        "zh": "充满……"
+      }
+    ]
+  },
+  "alter": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "改变"
+      }
+    ],
+    "phrases": []
+  },
+  "blunt": {
+    "collocations": [
+      "knife",
+      "pencil"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "直言不讳的；耿直的"
+      },
+      {
+        "pos": "adj",
+        "zh": "钝的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a pair of blunt scissors",
+        "zh": "一把不锋利的剪刀"
+      },
+      {
+        "en": "the blunt comment",
+        "zh": "直率的话"
+      }
+    ]
+  },
+  "click": {
+    "collocations": [
+      "button",
+      "link"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "（鼠标的）点击"
+      },
+      {
+        "pos": "v",
+        "zh": "（用鼠标）点击"
+      }
+    ],
+    "phrases": []
+  },
+  "connotation": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "内涵含义，隐含意义"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the negative connotation",
+        "zh": "贬义"
+      },
+      {
+        "en": "the cultural connotation",
+        "zh": "文化内涵"
+      },
+      {
+        "en": "the fundamental connotation",
+        "zh": "基本内涵"
+      }
+    ]
+  },
+  "constitute": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "构成，形成"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "constitute a crime",
+        "zh": "构成犯罪"
+      },
+      {
+        "en": "constitute a contrast",
+        "zh": "构成对比"
+      }
+    ]
+  },
+  "deliberately": {
+    "meanings": [
+      {
+        "pos": "adv",
+        "zh": "故意地"
+      }
+    ],
+    "phrases": []
+  },
+  "depressed": {
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "沮丧的，抑郁的"
+      }
+    ],
+    "phrases": []
+  },
+  "flame": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "发送愤怒（辱骂）的电子邮件（网帖）"
+      },
+      {
+        "pos": "v",
+        "zh": "点燃"
+      },
+      {
+        "pos": "n",
+        "zh": "火焰；烈焰；火舌"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "burst into flames",
+        "zh": "突然失火"
+      }
+    ]
+  },
+  "forge": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "打（铁等）；锻造"
+      },
+      {
+        "pos": "v",
+        "zh": "缔造；建立"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "forge a link",
+        "zh": "确立联系"
+      }
+    ]
+  },
+  "formation": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "组成；形成"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "word formation",
+        "zh": "构词法"
+      }
+    ]
+  },
+  "forum": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "论坛"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "World Economic Forum",
+        "zh": "世界经济论坛"
+      },
+      {
+        "en": "an academic forum",
+        "zh": "学术论坛"
+      },
+      {
+        "en": "conduct a forum",
+        "zh": "召开讨论会"
+      }
+    ]
+  },
+  "helpless": {
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "无助的；无能的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a helpless victim",
+        "zh": "无助的受害者"
+      }
+    ]
+  },
+  "idiom": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "习语；成语"
+      }
+    ],
+    "phrases": []
+  },
+  "integration": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "融合；结合；一体化"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "trade integration",
+        "zh": "贸易一体化"
+      },
+      {
+        "en": "global economic integration",
+        "zh": "全球经济一体化"
+      },
+      {
+        "en": "technological integration",
+        "zh": "技术整合"
+      }
+    ]
+  },
+  "mainstream": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "主流"
+      }
+    ],
+    "phrases": []
+  },
+  "modify": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "修改，更改"
+      }
+    ],
+    "phrases": []
+  },
+  "omit": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "删节；省略；遗漏"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "omit the information",
+        "zh": "遗漏了信息"
+      },
+      {
+        "en": "omit the details",
+        "zh": "略去细节"
+      }
+    ]
+  },
+  "originality": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "独创性；新颖；创意"
+      }
+    ],
+    "phrases": []
+  },
+  "penetrate": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "渗入；刺入"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "penetrate into …",
+        "zh": "刺入……；透入……"
+      }
+    ]
+  },
+  "principal": {
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "主要的；首要的"
+      },
+      {
+        "pos": "n",
+        "zh": "校长"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the assistant principal",
+        "zh": "副校长"
+      },
+      {
+        "en": "principal food",
+        "zh": "主食"
+      },
+      {
+        "en": "the principal factor",
+        "zh": "主要因素"
+      }
+    ]
+  },
+  "resemble": {
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "像；类似于"
+      }
+    ],
+    "phrases": []
+  },
+  "respect": {
+    "meanings": [
+      {
+        "pos": "",
+        "zh": "PHRASE 关于"
+      },
+      {
+        "pos": "n",
+        "zh": "（事物的）方面，细节"
+      },
+      {
+        "pos": "n",
+        "zh": "尊敬，尊重"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "in this respect",
+        "zh": "在这个方面"
+      },
+      {
+        "en": "deserve respect",
+        "zh": "应受到尊敬"
+      },
+      {
+        "en": "in respect of ...",
+        "zh": "关于……"
+      }
+    ]
+  },
+  "tendency": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "倾向；偏好"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "have a tendency to do sth.",
+        "zh": "有做某事的倾向"
+      }
+    ]
+  },
+  "unimportant": {
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "不重要的"
+      }
+    ],
+    "phrases": []
+  },
+  "variant": {
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "变体；变种"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a variant of …",
+        "zh": "……的变种"
+      }
+    ]
+  },
+  "varied": {
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "各种各样的"
+      }
+    ],
+    "phrases": []
+  }
+}

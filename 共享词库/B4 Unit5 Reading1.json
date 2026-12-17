@@ -1,0 +1,275 @@
+{
+  "acceptable": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "可以接受的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be acceptable to sb.",
+        "zh": "对某人来说是可接受的"
+      }
+    ]
+  },
+  "adolescent": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "（尤指16岁以下的）青少年"
+      },
+      {
+        "pos": "adj",
+        "zh": "青少年的；青春期的"
+      }
+    ],
+    "phrases": []
+  },
+  "casual": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "非正式的；随便的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "casual clothes",
+        "zh": "便装"
+      }
+    ]
+  },
+  "clarify": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "使清晰明了；阐明；澄清"
+      }
+    ],
+    "phrases": []
+  },
+  "conscious": {
+    "collocations": [
+      "decision",
+      "effort"
+    ],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "注意到的；意识到的"
+      },
+      {
+        "pos": "adj",
+        "zh": "有意的；刻意的"
+      },
+      {
+        "pos": "adj",
+        "zh": "有知觉的；有意识的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be conscious of …",
+        "zh": "意识到……"
+      }
+    ]
+  },
+  "contention": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "争论"
+      },
+      {
+        "pos": "n",
+        "zh": "看法，观点"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a point of contention",
+        "zh": "争论点"
+      },
+      {
+        "en": "a bone of contention",
+        "zh": "争论的焦点"
+      }
+    ]
+  },
+  "convey": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "表达；传递"
+      },
+      {
+        "pos": "v",
+        "zh": "运输；运送"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "convey … to sb.",
+        "zh": "向某人表达……"
+      }
+    ]
+  },
+  "deviate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "（使）背离；偏离"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "deviate from ...",
+        "zh": "偏离……"
+      }
+    ]
+  },
+  "diminish": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "削弱；贬低"
+      },
+      {
+        "pos": "v",
+        "zh": "减小；降低；减弱"
+      }
+    ],
+    "phrases": []
+  },
+  "gauge": {
+    "collocations": [
+      "fuel",
+      "temperature"
+    ],
+    "meanings": [
+      {
+        "pos": "v",
+        "zh": "估计，判定"
+      },
+      {
+        "pos": "n",
+        "zh": "测量仪器；测量标准"
+      }
+    ],
+    "phrases": []
+  },
+  "interaction": {
+    "collocations": [
+      "interpersonal",
+      "social"
+    ],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "交流"
+      },
+      {
+        "pos": "n",
+        "zh": "相互作用，干扰"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "interaction with …",
+        "zh": "与……的互动"
+      }
+    ]
+  },
+  "legitimate": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "正规的；正统的；合法的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "legitimate rights",
+        "zh": "合法权利"
+      }
+    ]
+  },
+  "offensive": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "冒犯的；无礼的"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be offensive to ...",
+        "zh": "对…...是冒犯的"
+      }
+    ]
+  },
+  "sarcasm": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "讽刺，嘲笑"
+      }
+    ],
+    "phrases": []
+  },
+  "sarcastic": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "adj",
+        "zh": "讽刺的，嘲笑的"
+      }
+    ],
+    "phrases": []
+  },
+  "shot": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "尝试；努力"
+      },
+      {
+        "pos": "n",
+        "zh": "开枪；射击"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "have a shot at ...",
+        "zh": "尝试……；试着去做……"
+      }
+    ]
+  },
+  "superior": {
+    "collocations": [],
+    "meanings": [
+      {
+        "pos": "n",
+        "zh": "上级；长者"
+      },
+      {
+        "pos": "adj",
+        "zh": "优良的；优秀的；优等的"
+      }
+    ],
+    "phrases": []
+  }
+}
