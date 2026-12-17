@@ -20,6 +20,7 @@ ENV_FILES = [
     "README.md",
     "requirements.txt",
     "audio_asr.py",
+    "export_essence.py",
     "llm_fallback.py",
     "solver.py",
     "test_solver.py",

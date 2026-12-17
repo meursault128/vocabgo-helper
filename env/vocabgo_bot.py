@@ -31,6 +31,10 @@ except ImportError:
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import audio_asr
+try:
+    import export_essence
+except ImportError:
+    export_essence = None  # type: ignore[assignment]
 import llm_fallback
 import solver
 import wordpacks
@@ -2250,10 +2254,11 @@ def _interactive_menu(default_args: argparse.Namespace) -> int:
         print(f"  1. {start_label}（回车默认）")
         print("  2. 配置 AI 接口")
         print("  3. 检测并修复环境")
-        print("  4. 退出")
+        print("  4. 提取考前精华资料（多义词/搭配/短语笔记与 Anki 词卡）")
+        print("  5. 退出")
         choice = _read_choice_instant(
-            "按键选择 [1-4] (回车默认 1): ",
-            {"1", "2", "3", "4", "r"},
+            "按键选择 [1-5] (回车默认 1): ",
+            {"1", "2", "3", "4", "5", "r"},
             default="1",
         )
 
@@ -2264,6 +2269,8 @@ def _interactive_menu(default_args: argparse.Namespace) -> int:
         elif choice == "3":
             _check_environment(base_dir, offer_repair=True)
         elif choice == "4":
+            _run_export_essence(base_dir)
+        elif choice == "5":
             return 0
 
 
@@ -2276,6 +2283,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="打开交互菜单模式并立即开始运行，暂停或出错后留在菜单可直接重启",
     )
     parser.add_argument("--check-env", action="store_true", help="检测运行环境与微信窗口后退出")
+    parser.add_argument("--export-essence", action="store_true", help="从 共享词库/ 提取考前精华笔记与 Anki 词卡后退出")
     parser.add_argument("--batch-size", type=int, default=10, help="每轮选词数量（默认 10）")
     parser.add_argument("--min-delay", type=float, default=0.25, help="每步操作最小停顿秒数（默认 0.25）")
     parser.add_argument("--max-delay", type=float, default=0.55, help="每步操作最大停顿秒数（默认 0.55）")
@@ -2293,11 +2301,32 @@ def build_arg_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def _run_export_essence(base_dir: Path) -> int:
+    if export_essence is None:
+        print("[精华提取] 当前环境缺少 export_essence.py。")
+        return 1
+    try:
+        stats = export_essence.build_essence_outputs(_pack_root(base_dir))
+    except (OSError, ValueError) as exc:
+        print(f"[精华提取] 导出失败：{exc}")
+        return 1
+    print(
+        f"[精华提取完成] 共导出 {stats['units']} 个单元 / {stats['total_entries']} 条词条"
+        f"（跨词性 {stats['multi_pos']} | 同词性多义 {stats['same_pos_poly']}"
+        f" | 搭配 {stats['collocations']} | 短语 {stats['phrases']} | 核实语境 {stats['choices']}）"
+    )
+    for out_path in stats["files"]:
+        print(f"  - {out_path}")
+    return 0
+
+
 def main(argv: Optional[list[str]] = None) -> int:
     _ensure_utf8_io()
     args = build_arg_parser().parse_args(argv)
     if args.check_env:
         return _check_environment(_code_dir())
+    if args.export_essence:
+        return _run_export_essence(_code_dir())
     if args.menu:
         return _interactive_menu(args)
     return run_bot(

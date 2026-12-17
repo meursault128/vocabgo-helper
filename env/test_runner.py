@@ -12,6 +12,10 @@ from pathlib import Path
 from unittest.mock import patch
 
 try:
+    import export_essence
+except ImportError:
+    export_essence = None
+try:
     import export_share
 except ImportError:
     export_share = None
@@ -548,7 +552,7 @@ class RunnerTests(unittest.TestCase):
     def test_menu_default_runs_and_exits(self):
         args = bot.build_arg_parser().parse_args([])
         with patch.object(bot, "run_bot", return_value=0) as run_mock:
-            with patch("builtins.input", side_effect=["", "4"]):
+            with patch("builtins.input", side_effect=["", "5"]):
                 self.assertEqual(bot._interactive_menu(args), 0)
         run_mock.assert_called_once()
         self.assertEqual(run_mock.call_args.kwargs["batch_size"], 10)
@@ -558,7 +562,7 @@ class RunnerTests(unittest.TestCase):
         out = io.StringIO()
         with (
             patch.object(bot, "run_bot", return_value=0),
-            patch("builtins.input", side_effect=["1", "4"]),
+            patch("builtins.input", side_effect=["1", "5"]),
             redirect_stdout(out),
         ):
             self.assertEqual(bot._interactive_menu(args), 0)
@@ -605,7 +609,7 @@ class RunnerTests(unittest.TestCase):
                 patch.object(bot.audio_asr, "check_audio_capabilities", return_value={"loopback": True, "sapi_en": True, "whisper": True}),
                 patch.object(bot.win_uia, "find_vocabgo_window", return_value=(123, 456, False)),
                 patch.object(bot.llm_fallback, "load_config", return_value=llm_fallback.LLMConfig(api_key="sk-secret-env-test", base_url="https://example.invalid/v1", model="demo-model", timeout_sec=10.0)),
-                patch("builtins.input", side_effect=["3", "4"]),
+                patch("builtins.input", side_effect=["3", "5"]),
                 redirect_stdout(out),
             ):
                 self.assertEqual(bot._interactive_menu(args), 0)
@@ -634,7 +638,7 @@ class RunnerTests(unittest.TestCase):
                 patch.object(bot.win_uia, "find_vocabgo_window", return_value=None),
                 patch.object(bot, "_install_packages_auto", return_value=True) as install_mock,
                 patch.object(bot.audio_asr, "prepare_whisper_model", return_value=True) as prep_mock,
-                patch("builtins.input", side_effect=["3", "y", "4"]),
+                patch("builtins.input", side_effect=["3", "y", "5"]),
                 redirect_stdout(out),
             ):
                 self.assertEqual(bot._interactive_menu(args), 0)
@@ -660,7 +664,7 @@ class RunnerTests(unittest.TestCase):
                 patch.object(bot.win_uia, "find_vocabgo_window", return_value=None),
                 patch.object(bot, "_install_packages_auto") as install_mock,
                 patch.object(bot.audio_asr, "prepare_whisper_model", return_value=True) as prep_mock,
-                patch("builtins.input", side_effect=["3", "y", "4"]),
+                patch("builtins.input", side_effect=["3", "y", "5"]),
                 redirect_stdout(out),
             ):
                 self.assertEqual(bot._interactive_menu(args), 0)
@@ -673,7 +677,7 @@ class RunnerTests(unittest.TestCase):
         args = bot.build_arg_parser().parse_args(["--auto-start"])
         with (
             patch.object(bot, "run_bot", side_effect=[bot.EXIT_RESTART, 1, 0]) as run_mock,
-            patch("builtins.input", side_effect=["r", "4"]),
+            patch("builtins.input", side_effect=["r", "5"]),
         ):
             self.assertEqual(bot._interactive_menu(args), 0)
         self.assertEqual(run_mock.call_count, 3)
@@ -1066,7 +1070,7 @@ class LLMFallbackTests(unittest.TestCase):
                 redirect_stdout(out),
             ):
                 # 1) Preset DeepSeek (option 2 -> 1 -> paste key with Bearer prefix, no URL/model typed)
-                with patch("builtins.input", side_effect=["2", "1", "Bearer sk-menu-secret-999", "4"]):
+                with patch("builtins.input", side_effect=["2", "1", "Bearer sk-menu-secret-999", "5"]):
                     self.assertEqual(bot._interactive_menu(args), 0)
                 cfg_preset = llm_fallback.load_config(root)
                 self.assertIsNotNone(cfg_preset)
@@ -1074,8 +1078,8 @@ class LLMFallbackTests(unittest.TestCase):
                 self.assertEqual(cfg_preset.model, "deepseek-chat")
                 self.assertEqual(cfg_preset.api_key, "sk-menu-secret-999")
 
-                # 2) Custom URL/model (option 2 -> 7 -> url -> model -> key) then Clear (option 2 -> 8) -> exit (4)
-                with patch("builtins.input", side_effect=["2", "7", "https://custom.api/v1", "custom-chat", "sk-custom-secret-888", "2", "8", "4"]):
+                # 2) Custom URL/model (option 2 -> 7 -> url -> model -> key) then Clear (option 2 -> 8) -> exit (5)
+                with patch("builtins.input", side_effect=["2", "7", "https://custom.api/v1", "custom-chat", "sk-custom-secret-888", "2", "8", "5"]):
                     self.assertEqual(bot._interactive_menu(args), 0)
                 self.assertIsNone(llm_fallback.load_config(root))
                 self.assertEqual(llm_fallback.read_local_meta(root)["model"], "custom-chat")
@@ -1994,6 +1998,72 @@ class RunnerLLMIntegrationTests(RunnerTests):
             self.assertTrue(bot.wordpacks.remove_choice(pack_path, "access", "get [access] to data", "n. 接近；使用的权利"))
             combined2, _ = bot.wordpacks.load_all_packs(root)
             self.assertEqual(combined2, {})
+
+    @unittest.skipIf(export_essence is None, "export_essence.py missing")
+    def test_export_essence_classifies_multi_pos_polysemy_and_writes_anki(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            packs_dir = root / "共享词库"
+            packs_dir.mkdir()
+            (packs_dir / "B4 Unit6 Text.json").write_text(
+                json.dumps({
+                    "aid": {
+                        "meanings": [{"pos": "v", "zh": "帮助"}, {"pos": "n", "zh": "援助"}],
+                        "phrases": [{"en": "financial aid", "zh": "经济援助"}],
+                        "collocations": [],
+                    },
+                    "communicate": {
+                        "meanings": [{"pos": "v", "zh": "联系；交流"}, {"pos": "v", "zh": "传达；传递"}],
+                        "phrases": [{"en": "communicate with sb.", "zh": "与某人交流"}],
+                        "collocations": ["ideas"],
+                        "choices": [{"ctx": "He [communicated] the news.", "zh": "v. 传达；传递"}],
+                    },
+                }, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            stats = export_essence.build_essence_outputs(root)
+            self.assertEqual(stats["units"], 1)
+            self.assertEqual(stats["multi_pos"], 1)
+            self.assertEqual(stats["same_pos_poly"], 1)
+            self.assertEqual(stats["collocations"], 1)
+            self.assertEqual(stats["phrases"], 2)
+            self.assertEqual(stats["choices"], 1)
+            essence_md, all_md, anki_tsv = stats["files"]
+            essence_text = essence_md.read_text(encoding="utf-8")
+            self.assertIn("**aid**", essence_text)
+            self.assertIn("**communicate**", essence_text)
+            self.assertIn("He [communicated] the news.", essence_text)
+            all_text = all_md.read_text(encoding="utf-8")
+            self.assertIn("B4 Unit6 Text（2 词）", all_text)
+            tsv_lines = [ln for ln in anki_tsv.read_text(encoding="utf-8").splitlines() if not ln.startswith("#")]
+            self.assertEqual(len(tsv_lines), 2)
+            self.assertTrue(all(len(ln.split("\t")) == 3 for ln in tsv_lines))
+            self.assertTrue(any("multi_pos" in ln for ln in tsv_lines))
+            self.assertTrue(any("polysemy" in ln for ln in tsv_lines))
+
+    @unittest.skipIf(export_essence is None, "export_essence.py missing")
+    def test_menu_option_4_extracts_essence_files(self):
+        args = bot.build_arg_parser().parse_args([])
+        out = io.StringIO()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            packs_dir = root / "共享词库"
+            packs_dir.mkdir()
+            (packs_dir / "B4 Unit5 Text.json").write_text(
+                json.dumps({"creep": {"meanings": [{"pos": "vi", "zh": "悄悄移动"}], "phrases": [], "collocations": []}}, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            with (
+                patch.object(bot, "__file__", str(root / "vocabgo_bot.py")),
+                patch("builtins.input", side_effect=["4", "5"]),
+                redirect_stdout(out),
+            ):
+                self.assertEqual(bot._interactive_menu(args), 0)
+            self.assertTrue((root / "考前精华" / "高频易混与多义词精华.md").is_file())
+            self.assertTrue((root / "考前精华" / "全单元词汇与短语总表.md").is_file())
+            self.assertTrue((root / "考前精华" / "Anki词卡.tsv").is_file())
+            self.assertIn("[精华提取完成]", out.getvalue())
+
 
 
 
