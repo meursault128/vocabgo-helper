@@ -2005,6 +2005,9 @@ class RunnerLLMIntegrationTests(RunnerTests):
             root = Path(td)
             packs_dir = root / "共享词库"
             packs_dir.mkdir()
+            legacy_dir = root / "考前精华"
+            legacy_dir.mkdir()
+            (legacy_dir / "高频易混与多义词精华.md").write_text("# old", encoding="utf-8")
             (packs_dir / "B4 Unit6 Text.json").write_text(
                 json.dumps({
                     "aid": {
@@ -2021,20 +2024,31 @@ class RunnerLLMIntegrationTests(RunnerTests):
                 }, ensure_ascii=False),
                 encoding="utf-8",
             )
-            stats = export_essence.build_essence_outputs(root)
+
+            def fake_pdf(_html_path, pdf_path):
+                pdf_path.write_bytes(b"%PDF-1.4\n%fake\n")
+                return True
+
+            with patch.object(export_essence, "_render_pdf_from_html", side_effect=fake_pdf) as pdf_mock:
+                stats = export_essence.build_essence_outputs(root)
+            pdf_mock.assert_called_once()
+            self.assertTrue(stats["pdf_generated"])
             self.assertEqual(stats["units"], 1)
             self.assertEqual(stats["multi_pos"], 1)
             self.assertEqual(stats["same_pos_poly"], 1)
             self.assertEqual(stats["collocations"], 1)
             self.assertEqual(stats["phrases"], 2)
             self.assertEqual(stats["choices"], 1)
-            essence_md, all_md, anki_tsv = stats["files"]
-            essence_text = essence_md.read_text(encoding="utf-8")
-            self.assertIn("**aid**", essence_text)
-            self.assertIn("**communicate**", essence_text)
-            self.assertIn("He [communicated] the news.", essence_text)
-            all_text = all_md.read_text(encoding="utf-8")
-            self.assertIn("B4 Unit6 Text（2 词）", all_text)
+            pdf_file, html_file, anki_tsv = stats["files"]
+            self.assertTrue(pdf_file.is_file())
+            html_text = html_file.read_text(encoding="utf-8")
+            self.assertIn("width=device-width", html_text)
+            self.assertIn("size: 148mm 210mm", html_text)
+            self.assertIn("quiz-mode", html_text)
+            self.assertIn('<span class="word">aid</span>', html_text)
+            self.assertIn('<span class="word">communicate</span>', html_text)
+            self.assertIn("He [communicated] the news.", html_text)
+            self.assertFalse((legacy_dir / "高频易混与多义词精华.md").exists())
             tsv_lines = [ln for ln in anki_tsv.read_text(encoding="utf-8").splitlines() if not ln.startswith("#")]
             self.assertEqual(len(tsv_lines), 2)
             self.assertTrue(all(len(ln.split("\t")) == 3 for ln in tsv_lines))
@@ -2055,12 +2069,12 @@ class RunnerLLMIntegrationTests(RunnerTests):
             )
             with (
                 patch.object(bot, "__file__", str(root / "vocabgo_bot.py")),
+                patch.object(export_essence, "_render_pdf_from_html", return_value=False),
                 patch("builtins.input", side_effect=["4", "5"]),
                 redirect_stdout(out),
             ):
                 self.assertEqual(bot._interactive_menu(args), 0)
-            self.assertTrue((root / "考前精华" / "高频易混与多义词精华.md").is_file())
-            self.assertTrue((root / "考前精华" / "全单元词汇与短语总表.md").is_file())
+            self.assertTrue((root / "考前精华" / "考前精华手机版.html").is_file())
             self.assertTrue((root / "考前精华" / "Anki词卡.tsv").is_file())
             self.assertIn("[精华提取完成]", out.getvalue())
 

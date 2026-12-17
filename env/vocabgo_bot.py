@@ -2254,7 +2254,7 @@ def _interactive_menu(default_args: argparse.Namespace) -> int:
         print(f"  1. {start_label}（回车默认）")
         print("  2. 配置 AI 接口")
         print("  3. 检测并修复环境")
-        print("  4. 提取考前精华资料（多义词/搭配/短语笔记与 Anki 词卡）")
+        print("  4. 提取考前精华资料（生成手机版 PDF / HTML 与 Anki 词卡）")
         print("  5. 退出")
         choice = _read_choice_instant(
             "按键选择 [1-5] (回车默认 1): ",
@@ -2283,7 +2283,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="打开交互菜单模式并立即开始运行，暂停或出错后留在菜单可直接重启",
     )
     parser.add_argument("--check-env", action="store_true", help="检测运行环境与微信窗口后退出")
-    parser.add_argument("--export-essence", action="store_true", help="从 共享词库/ 提取考前精华笔记与 Anki 词卡后退出")
+    parser.add_argument("--export-essence", action="store_true", help="从 共享词库/ 生成手机版考前精华 (PDF/HTML/Anki) 后退出")
     parser.add_argument("--batch-size", type=int, default=10, help="每轮选词数量（默认 10）")
     parser.add_argument("--min-delay", type=float, default=0.25, help="每步操作最小停顿秒数（默认 0.25）")
     parser.add_argument("--max-delay", type=float, default=0.55, help="每步操作最大停顿秒数（默认 0.55）")
